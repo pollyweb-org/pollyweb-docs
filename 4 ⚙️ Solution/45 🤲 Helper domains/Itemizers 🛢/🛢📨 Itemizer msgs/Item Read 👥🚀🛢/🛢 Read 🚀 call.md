@@ -40,7 +40,7 @@ Body:
 ## Synchronous Response
 
 ```yaml
-Item: :{Item}:
+Item: ":{Item}:"
 Set: MyTable
 Version: <version-uuid>
 ```
